@@ -15,7 +15,7 @@ The project demonstrates how different slopes and intercepts affect how data is 
 - **`lab3.py`** – Main program.  
   Reads `unlabelled_data.csv`, classifies each point as 0 or 1 using \(y = −x + 0.2\),  
   saves the results to `labelled_data.csv`, and plots the data with the decision boundary.
-- **`labelled_data.csv`** – Output file containing the labelled points.
+- **`data/labelled_data.csv`** – Output file containing the labelled points.
 - **`report.ipynb`** – VG section. Compares my line with  
   \(f(x)=−0.489x\), \(g(x)=−2x+0.16\), \(h(x)=800x−120\), and \(y=x\),  
   discusses how each divides the data.
